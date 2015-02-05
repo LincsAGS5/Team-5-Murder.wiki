@@ -22,7 +22,7 @@ Estimated Time = 8 hours
 
 6) As a player, I would want the visuals of the objects to look 3D in order to give the game environment depth.
 
-Estimated Time =
+Estimated Time = 8 hours
 
 7) As a player, I would want to have simple controls so I can maneuver easily around the game.
 
