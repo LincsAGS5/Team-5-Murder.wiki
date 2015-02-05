@@ -106,6 +106,10 @@ As Darren, I would want the game to have variable graphical settings, so that pl
 
 Estimated Time = 2 hours
 
+
+***
+
+
 **David Illidge**
 
 **User Story 1**
@@ -157,6 +161,9 @@ Estimated Time = 1 hours
 As Darren I want an option to select which case to try and solve so there is no frustration by being forced to play the same case chosen at random or a case which doesn't sound interesting.
 
 Estimated Time = 1 hours
+
+
+***
 
 
 Estimated Time = [1|2|4|8]hrs no more than 8
