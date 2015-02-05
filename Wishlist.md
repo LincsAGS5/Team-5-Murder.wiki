@@ -10,8 +10,19 @@ Vital!
 
 As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
 
-Estimated Time = 8 hours
+Estimated Time = EPIC!!!!!
 
+Ready Story: Examine objects: Keys, Notes, Journals, Books, Bullets, Knives, etc. Est 4 hours
+             Going Inventory. Est = 2 hours
+             Examine Item in Inventory. Est = 1 hour
+             Update Journal. Est = 8 hours
+             Opening doors. Est = 2 hours
+             Talking to people. Est = Epic
+             Accuse murder. Est = 4 hours 
+             
+
+                            
+ 
 **User Story 3**
  As Darren, I would want different types of puzzles to keep the game fresh and exciting.
 
@@ -37,7 +48,7 @@ Vital!
 
 As Jennifer, I would want to have simple controls so I can maneuver easily around the game.
 
-Estimated Time = 1 hour
+Estimated Time = 2 hour
 
 **User Story 8**
 As Darren, I would want to have an option for movement speed at the start of the game so that I can either go quickly through the level or slowly.
@@ -121,7 +132,7 @@ Vital!
 
 As a Darren I want smooth character movement and interaction with objects so the game has good game flow.
 
-Estimated Time = 2 hours
+Estimated Time = EPIC!!!
 
 **User Story 2**
 As Jennifer I want an easy to use interface so that the game can be easily interacted with with a wheelchair.
