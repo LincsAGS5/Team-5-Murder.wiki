@@ -5,7 +5,7 @@ As Martin, I would want to have multiple choice throughout the game so there can
 
 Estimated Time = 4 hours
 
-**User Story 2**
+**User Story 2** Vital! 
  As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
 
 Estimated Time = 8 hours
@@ -30,7 +30,7 @@ Estimated Time = 8 hours
 
 Estimated Time = 8 hours
 
-**User Story 7**
+**User Story 7** Vital!
  As Jennifer, I would want to have simple controls so I can maneuver easily around the game.
 
 Estimated Time = 1 hour
@@ -112,7 +112,7 @@ Estimated Time = 2 hours
 
 **David Illidge**
 
-**User Story 1**
+**User Story 1** Vital!
 As a Darren I want smooth character movement and interaction with objects so the game has good game flow.
 
 Estimated Time = 2 hours
@@ -127,7 +127,7 @@ As Jennifer I want the game to be able to be used by both keyboard and wheelchai
 
 Estimated Time = 2 hours
 
-**User Story 4**
+**User Story 4** Vital!
 As Martin I want the controls to be simple to use so they can be quickly learnt and the player can get straight into the game.
 
 Estimated Time = 2 hours
@@ -137,7 +137,7 @@ As Darren I want smooth camera movement with the occulus rift so no nausea is fe
 
 Estimated Time = 4 hours
 
-**User Story 6**
+**User Story 6** Vital!
 As Martin I want easy interaction with game objects when examining them so that they aren't difficult to pick up.
 
 Estimated Time = 8 hours
@@ -147,7 +147,7 @@ As Darren I want penalties for incorrect guesses when trying to solve the murder
 
 Estimated Time = 2 hours
 
-**User Story 8**
+**User Story 8** Vital!
 As Jennifer I want an easy to navigate level so that you don't keep getting lost so the player can focus more on the puzzles of the game.
 
 Estimated Time = 4 hours
