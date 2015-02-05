@@ -106,6 +106,58 @@ As Darren, I would want the game to have variable graphical settings, so that pl
 
 Estimated Time = 2 hours
 
+**David Illidge**
+
+**User Story 1**
+As a Darren I want smooth character movement and interaction with objects so the game has good game flow.
+
+Estimated Time = 2 hours
+
+**User Story 2**
+As Jennifer I want an easy to use interface so that the game can be easily interacted with with a wheelchair.
+
+Estimated Time = 4 hours
+
+**User Story 3**
+As Jennifer I want the game to be able to be used by both keyboard and wheelchair so multiple types of play can be used.
+
+Estimated Time = 2 hours
+
+**User Story 4**
+As Martin I want the controls to be simple to use so they can be quickly learnt and the player can get straight into the game.
+
+Estimated Time = 2 hours
+
+**User Story 5**
+As Darren I want smooth camera movement with the occulus rift so no nausea is felt during game play.
+
+Estimated Time = 4 hours
+
+**User Story 6**
+As Martin I want easy interaction with game objects when examining them so that they aren't difficult to pick up.
+
+Estimated Time = 8 hours
+
+**User Story 7**
+As Darren I want penalties for incorrect guesses when trying to solve the murder so that the game can't be cheated by just guessing everyone as being the murderer.
+
+Estimated Time = 2 hours
+
+**User Story 8**
+As Jennifer I want an easy to navigate level so that you don't keep getting lost so the player can focus more on the puzzles of the game.
+
+Estimated Time = 4 hours
+
+**User Story 9**
+As Jennifer I want a set time limit to solve the case which goes at a steady pace.
+
+Estimated Time = 1 hours
+
+**User Story 10**
+As Darren I want an option to select which case to try and solve so there is no frustration by being forced to play the same case chosen at random or a case which doesn't sound interesting.
+
+Estimated Time = 1 hours
+
 
 Estimated Time = [1|2|4|8]hrs no more than 8
 Acceptance Criteria 1 = How do we know the story is done?
