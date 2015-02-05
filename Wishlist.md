@@ -32,8 +32,10 @@ Estimated Time = 8 hours
 
 Estimated Time = 8 hours
 
-**User Story 7** Vital!
- As Jennifer, I would want to have simple controls so I can maneuver easily around the game.
+**User Story 7** 
+Vital!
+
+As Jennifer, I would want to have simple controls so I can maneuver easily around the game.
 
 Estimated Time = 1 hour
 
@@ -114,7 +116,9 @@ Estimated Time = 2 hours
 
 **David Illidge**
 
-**User Story 1** Vital!
+**User Story 1** 
+Vital!
+
 As a Darren I want smooth character movement and interaction with objects so the game has good game flow.
 
 Estimated Time = 2 hours
@@ -129,7 +133,9 @@ As Jennifer I want the game to be able to be used by both keyboard and wheelchai
 
 Estimated Time = 2 hours
 
-**User Story 4** Vital!
+**User Story 4** 
+Vital!
+
 As Martin I want the controls to be simple to use so they can be quickly learnt and the player can get straight into the game.
 
 Estimated Time = 2 hours
