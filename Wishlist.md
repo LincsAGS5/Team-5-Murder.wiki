@@ -146,6 +146,7 @@ As Darren I want smooth camera movement with the occulus rift so no nausea is fe
 Estimated Time = 4 hours
 
 **User Story 6** Vital!
+
 As Martin I want easy interaction with game objects when examining them so that they aren't difficult to pick up.
 
 Estimated Time = 8 hours
@@ -156,6 +157,7 @@ As Darren I want penalties for incorrect guesses when trying to solve the murder
 Estimated Time = 2 hours
 
 **User Story 8** Vital!
+
 As Jennifer I want an easy to navigate level so that you don't keep getting lost so the player can focus more on the puzzles of the game.
 
 Estimated Time = 4 hours
@@ -177,7 +179,7 @@ Dayo Oye
 
 1. As Martin I would like the game to have enough side contents in the case i get tired of the main objectives. In a sense I want to be able to play at my own pace.
 
-Estimated = 5 hours
+Estimated = 4 hours
 
 2. As Jennifer I would not want loading screens in the game. When i'm immersed in a game I do not want loading screens breaking the immersion.
 
@@ -185,7 +187,7 @@ Estimated = 2 hours
 
 3. As Darren, I would want hints through-out the game to help me out when I get stuck at a particular stage.
 
-Estimated = 6 hours
+Estimated = 4 hours
 
 4. As Jennifer I would want the characters to have some kind of back story so I can emotionally relate to them more.
 
@@ -197,7 +199,7 @@ Estimated = 8 hours
 
 6. As Darren I would like a status bar so I know how long i have left to complete an objective.
 
-Estimated = 5 hours
+Estimated = 4 hours
 
 7. As Jennifer I would want difficulty levels. A less difficulty mode can give me hints in the form of music change when near a clue. In the harder modes, the game will provide zero clues.
 
@@ -213,7 +215,7 @@ Estimated = 8 hours
 
 10. As Jennifer I would want there to be checkpoints where my progression is saved so I would not have to start all over again.
 
-Estimated = 7 hours
+Estimated = 8 hours
 
 Estimated Time = [1|2|4|8]hrs no more than 8
 Acceptance Criteria 1 = How do we know the story is done?
