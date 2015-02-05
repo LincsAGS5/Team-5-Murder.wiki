@@ -5,8 +5,10 @@ As Martin, I would want to have multiple choice throughout the game so there can
 
 Estimated Time = 4 hours
 
-**User Story 2** Vital! 
- As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
+**User Story 2** 
+Vital! 
+
+As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
 
 Estimated Time = 8 hours
 
