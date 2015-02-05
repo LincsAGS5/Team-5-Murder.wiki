@@ -1,4 +1,4 @@
-**Alex Rimes **
+****Alex Rimes ****
 
 **User Story 1**
 As Martin, I would want to have multiple choice throughout the game so there can be possible different endings.
