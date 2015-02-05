@@ -2,6 +2,7 @@
 
 **User Story 1**
 As a player, I would want to have multiple choice throughout the game so there can be possible different endings.
+
 Estimated Time = 4 hours
 
 **User Story 2**
