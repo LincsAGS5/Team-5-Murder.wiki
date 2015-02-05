@@ -62,47 +62,47 @@ As Jennifer, I would want believable voice acting, to give the game more immersi
 Estimated Time = 4 hours
 
 **User Story 2**
-As a Jennifer, I would want the game to contain relevant audio cues and sound effects, making the game more suspenseful and fun to play.
+As Jennifer, I would want the game to contain relevant audio cues and sound effects, making the game more suspenseful and fun to play.
 
 Estimated Time = 4 hours
 
 **User Story 3**
-As a Darren, I would want to see high quality graphics so that the game is not painful to navigate and look at, it is pleasing to the eye instead.
+As Darren, I would want to see high quality graphics so that the game is not painful to navigate and look at, it is pleasing to the eye instead.
 
 Estimated Time = 8 hours
 
 **User Story 4**
-As a Martin, I would want the game to have a unique art style that helps it to stand out among similar game concepts whilst also retaining an approachable look.
+As Martin, I would want the game to have a unique art style that helps it to stand out among similar game concepts whilst also retaining an approachable look.
 
 Estimated Time = 1 hour
 
 **User Story 5**
-As a Martin, I would want a deep, immersing story that would make me want to return to the game again and again to see it through.
+As Martin, I would want a deep, immersing story that would make me want to return to the game again and again to see it through.
 
 Estimated Time = 4 hours
 
 **User Story 6**
-As a Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
+As Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
 
 Estimated Time = 8 hours
 
 **User Story 7**
-As a Martin, I would want to create believable, likeable characters that the player will associate and care for, making the plot feel more important.
+As Martin, I would want to create believable, likeable characters that the player will associate and care for, making the plot feel more important.
 
 Estimated Time = 1 hour
 
 **User Story 8**
-As a Jennifer, I would want the UI and menus to be easy to navigate and visually appealing, so I can quickly and easily play the game.
+As Jennifer, I would want the UI and menus to be easy to navigate and visually appealing, so I can quickly and easily play the game.
 
 Estimated Time = 2 hours
 
 **User Story 9**
-As a Jennifer, I would want the game to contain nothing I would find insulting, either visually or via audio. This way I would not feel discriminated against whilst playing this game.
+As Jennifer, I would want the game to contain nothing I would find insulting, either visually or via audio. This way I would not feel discriminated against whilst playing this game.
 
 Estimated Time = 1 hour
 
 **User Story 10**
-As a Darren, I would want the game to have variable graphical settings, so that players are capable of playing the game, regardless of the console it’s played on.
+As Darren, I would want the game to have variable graphical settings, so that players are capable of playing the game, regardless of the console it’s played on.
 
 Estimated Time = 2 hours
 
