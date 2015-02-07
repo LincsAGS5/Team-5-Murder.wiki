@@ -19,7 +19,20 @@ Ready Story: Examine objects: Keys, Notes, Journals, Books, Bullets, Knives, Boo
              Opening doors. Est = 2 hours
              Talking to people. Est = Epic
              Accuse murder. Est = 4 hours 
-             
+
+Ready Story: Models for first sprint:
+             Keys = 1 hour                       (Ground floor)- kitchen, dinning room, drawing room, living room,    
+             Notes = 1 hour                                      W.c, study, games room, central foyer. = 2 hours
+             Journals = 1 hour                    Doors - dining room, drawing room, entrance, living room,  
+             Books = 1 hour                               kitchen = 1 hour
+             Bullets = 1 hour
+             Knives = 1 hour
+             Book Case = 1 hour
+             Glass cup = 1 hour
+             Vase = 1 hour
+             Plates = 1 hour
+             Chairs = 1 hour
+             Unit = 1 hour
 
                             
  
