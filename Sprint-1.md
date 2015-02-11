@@ -1,10 +1,30 @@
 Alex Rimes 
 
+
+***
+
+***
+
+
+
 Josh Graves
+
+
+***
+
+***
+
+
 
 David Illidge
 
-Dayo 
+
+***
+***
+
+
+
+Dayo Oye
 Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
  Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
  Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
@@ -19,13 +39,8 @@ Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living r
  Unit = 1 hour
 
 
-
-
-
-
-
-
-
+***
+***
 
 Status should show either:
 
@@ -33,3 +48,4 @@ ToDo - The story is as yet unassigned
 <Who> - The name of the person the story is assigned to
 TestMe - The story has been completed and needs approval* from the group
 *Work that have been approved should have its story moved to the Completed page.
+
