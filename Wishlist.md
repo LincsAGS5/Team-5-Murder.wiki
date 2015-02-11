@@ -16,9 +16,9 @@ As Jennifer, I would want a interactive environment so the player can pick up di
 
 Estimated Time = EPIC!!!!!
 
-Ready Story: Examine objects: Keys, Notes, Journals, Books, Bullets, Knives, Bookcases,  etc. Est 4 hours
+Ready Story: 
 
-
+             Examine objects: Keys, Notes, Journals, Books, Bullets, Knives, Bookcases,  etc. Est 4 hours
              Going Inventory. Est = 2 hours
              Examine Item in Inventory. Est = 1 hour
              Update Journal. Est = 8 hours
@@ -26,7 +26,9 @@ Ready Story: Examine objects: Keys, Notes, Journals, Books, Bullets, Knives, Boo
              Talking to people. Est = Epic
              Accuse murder. Est = 4 hours 
 
-Ready Story: Models for first sprint:
+Ready Story: 
+Models for first sprint:
+             
              Keys = 1 hour                       (Ground floor)- kitchen, dinning room, drawing room, living room,    
              Notes = 1 hour                                      W.c, study, games room, central foyer. = 2 hours
              Journals = 1 hour                    Doors - dining room, drawing room, entrance, living room,  
