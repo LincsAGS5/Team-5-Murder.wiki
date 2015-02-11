@@ -17,6 +17,8 @@ As Jennifer, I would want a interactive environment so the player can pick up di
 Estimated Time = EPIC!!!!!
 
 Ready Story: Examine objects: Keys, Notes, Journals, Books, Bullets, Knives, Bookcases,  etc. Est 4 hours
+
+
              Going Inventory. Est = 2 hours
              Examine Item in Inventory. Est = 1 hour
              Update Journal. Est = 8 hours
