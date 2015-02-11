@@ -314,7 +314,7 @@ Estimated Time = 1 hours
 
 ***
 
-Dayo Oye
+**Dayo Oye**
 
 1. As Martin I would like the game to have enough side contents in the case i get tired of the main objectives. In a sense I want to be able to play at my own pace.
 
