@@ -1,12 +1,10 @@
 Alex Rimes 
 
+Josh Graves
 
+David Illidge
 
-
-
-
-
-Dayo
+Dayo 
 Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
  Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
  Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
