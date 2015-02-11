@@ -18,13 +18,13 @@ Estimated Time = EPIC!!!!!
 
 Ready Story: 
 
-  Examine objects: Keys, Notes, Journals, Books, Bullets, Knives, Bookcases, etc. Est 4 hours
-  Going Inventory. Est = 2 hours
-  Examine Item in Inventory. Est = 1 hour
-  Update Journal. Est = 8 hours
-  Opening doors. Est = 2 hours
-  Talking to people. Est = Epic
-  Accuse murder. Est = 4 hours 
+        Examine objects: Keys, Notes, Journals, Books, Bullets, Knives, Bookcases, etc. Est 4 hours
+        Going Inventory. Est = 2 hours
+        Examine Item in Inventory. Est = 1 hour
+        Update Journal. Est = 8 hours
+        Opening doors. Est = 2 hours
+        Talking to people. Est = Epic
+        Accuse murder. Est = 4 hours 
 
 Ready Story: 
 Models for first sprint:
