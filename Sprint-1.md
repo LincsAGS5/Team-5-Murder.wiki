@@ -36,11 +36,11 @@ User Story: As Jennifer, I would want a interactive environment so the player ca
 
 Ready Stories:
 
-ToDo: Description of Objects: 4 hours
+Test me:  To write short descriptions for every in-game object.
 
-ToDo: Objects description in Inventory: 1 hour
-
-*Adding More* 
+Elapsed Time - 8hrs
+ 
+Acceptance Criteria - Every object should have at least one short description of at least one sentence in length
 
 
 ***
