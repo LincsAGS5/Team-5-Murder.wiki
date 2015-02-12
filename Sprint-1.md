@@ -6,7 +6,17 @@ Ready Stories:
 
 Test me : Update Journal Description: 4 Hours
 
+Acceptance Criteria 1: The Journals will be updated every time the player solves a puzzle.
+
+Acceptance Criteria 2: The player finds all of the clues to do with the current case.
+
+Acceptance Criteria 3: Finding important objects to do with the case.
+
 Test me: Talking to people: 2 Hours
+
+Acceptance Criteria 1: The player will interact with the characters in game and then dialogue proceeds.
+
+Acceptance Criteria 2: The characters changes due to player actions.
 
 Scrub Master duties: 2 hours 
 
