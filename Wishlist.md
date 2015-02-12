@@ -50,11 +50,8 @@ Models for first sprint:
      Unit = 1 hour
 
 
-Acceptance Criteria 1: 
+Acceptance Criteria 1: Almost everything in the game will be intractable and have dialogue with them.
 
-Acceptance Criteria 2: 
-
-Acceptance Criteria 3: 
 
 
 ***
