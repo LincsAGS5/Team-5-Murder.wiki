@@ -65,6 +65,12 @@ Acceptance Criteria 3:
 
 Estimated Time = 4 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -73,6 +79,12 @@ Estimated Time = 4 hours
  As Darren, I would want replay-ability to make it interesting constantly.
 
 Estimated Time = 4 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -83,6 +95,12 @@ As Martin, I would want the Oculus Rift to provide a decent amount of immersion 
 
 Estimated Time = 8 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -91,6 +109,12 @@ Estimated Time = 8 hours
  As Martin, I would want the visuals of the objects to look 3D in order to give the game environment depth.
 
 Estimated Time = 8 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -103,6 +127,12 @@ As Jennifer, I would want to have simple controls so I can maneuver easily aroun
 
 Estimated Time = 2 hour
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -111,6 +141,12 @@ Estimated Time = 2 hour
 As Darren, I would want to have an option for movement speed at the start of the game so that I can either go quickly through the level or slowly.
 
 Estimated Time = 2 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -121,6 +157,12 @@ As Jennifer, I would want to be able to manage my inventory to keep it nicely or
 
 Estimated Time = 1 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -129,6 +171,12 @@ Estimated Time = 1 hours
  As Jennifer, I would like to be able to pick between different characters at the start of the game to give alternative options in solving a case.
 
 Estimated Time = 1 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 
@@ -144,6 +192,12 @@ As Jennifer, I would want believable voice acting, to give the game more immersi
 
 Estimated Time = 4 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -152,6 +206,12 @@ Estimated Time = 4 hours
 As Jennifer, I would want the game to contain relevant audio cues and sound effects, making the game more suspenseful and fun to play.
 
 Estimated Time = 4 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -162,6 +222,12 @@ As Darren, I would want to see high quality graphics so that the game is not pai
 
 Estimated Time = 8 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -170,6 +236,12 @@ Estimated Time = 8 hours
 As Martin, I would want the game to have a unique art style that helps it to stand out among similar game concepts whilst also retaining an approachable look.
 
 Estimated Time = 1 hour
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -180,6 +252,11 @@ As Martin, I would want a deep, immersing story that would make me want to retur
 
 Estimated Time = 4 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 ***
 
@@ -188,6 +265,12 @@ Estimated Time = 4 hours
 As Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
 
 Estimated Time = 8 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -198,6 +281,12 @@ As Martin, I would want to create believable, likeable characters that the playe
 
 Estimated Time = 1 hour
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -206,6 +295,12 @@ Estimated Time = 1 hour
 As Jennifer, I would want the UI and menus to be easy to navigate and visually appealing, so I can quickly and easily play the game.
 
 Estimated Time = 2 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -216,6 +311,12 @@ As Jennifer, I would want the game to contain nothing I would find insulting, ei
 
 Estimated Time = 1 hour
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -224,6 +325,12 @@ Estimated Time = 1 hour
 As Darren, I would want the game to have variable graphical settings, so that players are capable of playing the game, regardless of the console it’s played on.
 
 Estimated Time = 2 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -241,6 +348,12 @@ As a Darren I want smooth character movement and interaction with objects so the
 
 Estimated Time = EPIC!!!
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -250,6 +363,12 @@ As Jennifer I want an easy to use interface so that the game can be easily inter
 
 Estimated Time = 4 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -258,6 +377,12 @@ Estimated Time = 4 hours
 As Jennifer I want the game to be able to be used by both keyboard and wheelchair so multiple types of play can be used.
 
 Estimated Time = 2 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -270,6 +395,11 @@ As Martin I want the controls to be simple to use so they can be quickly learnt 
 
 Estimated Time = 2 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 ***
 
@@ -278,6 +408,12 @@ Estimated Time = 2 hours
 As Darren I want smooth camera movement with the occulus rift so no nausea is felt during game play.
 
 Estimated Time = 4 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -289,6 +425,12 @@ As Martin I want easy interaction with game objects when examining them so that 
 
 Estimated Time = 8 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -297,6 +439,12 @@ Estimated Time = 8 hours
 As Darren I want penalties for incorrect guesses when trying to solve the murder so that the game can't be cheated by just guessing everyone as being the murderer.
 
 Estimated Time = 2 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -308,6 +456,12 @@ As Jennifer I want an easy to navigate level so that you don't keep getting lost
 
 Estimated Time = 4 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -317,6 +471,12 @@ As Jennifer I want a set time limit to solve the case which goes at a steady pac
 
 Estimated Time = 1 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -325,6 +485,12 @@ Estimated Time = 1 hours
 As Darren I want an option to select which case to try and solve so there is no frustration by being forced to play the same case chosen at random or a case which doesn't sound interesting.
 
 Estimated Time = 1 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -337,6 +503,12 @@ Estimated Time = 1 hours
 
 Estimated = 4 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -344,6 +516,12 @@ Estimated = 4 hours
 2. As Jennifer I would not want loading screens in the game. When i'm immersed in a game I do not want loading screens breaking the immersion.
 
 Estimated = 2 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -353,6 +531,12 @@ Estimated = 2 hours
 
 Estimated = 4 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -360,6 +544,12 @@ Estimated = 4 hours
 4. As Jennifer I would want the characters to have some kind of back story so I can emotionally relate to them more.
 
 Estimated = 4 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -369,6 +559,12 @@ Estimated = 4 hours
 
 Estimated = 8 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -376,6 +572,12 @@ Estimated = 8 hours
 6. As Darren I would like a status bar so I know how long i have left to complete an objective.
 
 Estimated = 4 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -385,6 +587,12 @@ Estimated = 4 hours
 
 Estimated = 8 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -392,6 +600,12 @@ Estimated = 8 hours
 8. As Darren I would want an option to fast travel to other rooms in the game so i don't have to navigate around to them all the time.
 
 Estimated = 4 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
@@ -401,6 +615,12 @@ Estimated = 4 hours
 
 Estimated = 8 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -408,6 +628,12 @@ Estimated = 8 hours
 10. As Jennifer I would want there to be checkpoints where my progression is saved so I would not have to start all over again.
 
 Estimated = 8 hours
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
