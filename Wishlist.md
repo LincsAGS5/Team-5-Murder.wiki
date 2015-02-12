@@ -42,12 +42,12 @@ Models for first sprint:
      Books = 1 hour      Kitchen = 1 hour
      Bullets = 1 hour    Lamp = 1 hour
      Knives = 1 hour     Table = 1 hour
-     Book Case = 1 hour
-     Glass cup = 1 hour
-     Vase = 1 hour
-     Plates = 1 hour
-     Chairs = 1 hour
-     Unit = 1 hour
+     Book Case = 1 hour  Draws x2 = 2 hours
+     Glass cup = 1 hour  Cupboard = 1 hour
+     Vase = 1 hour       Bed = 1 hour
+     Plates = 1 hours
+     Chairs = 2 hours
+     Unit = 1 hours
 
 Acceptance Criteria 1: Almost everything in the game will be intractable and have dialogue with them.
 
