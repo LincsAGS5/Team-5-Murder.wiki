@@ -54,7 +54,7 @@ Acceptance Criteria - Every object should have at least one short description of
 User Story: As Jennifer, I would want to have simple controls so I can maneuver easily around the game.
 
 Ready Stories: 
-First person Up, Down, Left, Right movement controls. 2 hours
+Test me: First person Up, Down, Left, Right movement controls. 2 hours
 
 Estimated Time = 2 hour
 
@@ -70,9 +70,9 @@ Acceptance Criteria 3: Up, Down move forwards and backwards. Left, Right rotates
 As Jennifer I want an easy to navigate level so that you don't keep getting lost so the player can focus more on the puzzles of the game.
 
 Ready Stories:
-Level created to dimensions and layout specified in design document. 4 hours
+Test me: Level created to dimensions and layout specified in design document. 4 hours
 
-Each room loaded separately and moves rooms when door is clicked on. 2 hours.
+Test me: Each room loaded separately and moves rooms when door is clicked on. 2 hours.
 
 Acceptance Criteria 1: Level design follows the floor plan and dimensions of the rooms.
 
