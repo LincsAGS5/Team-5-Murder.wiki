@@ -43,6 +43,8 @@ User Story: As Jennifer, I would want to have simple controls so I can maneuver 
 
 Ready Stories: 
 
+*Need more*
+
 
 
 
