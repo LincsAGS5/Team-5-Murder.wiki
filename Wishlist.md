@@ -5,12 +5,6 @@ As Martin, I would want to have multiple choice throughout the game so there can
 
 Estimated Time = 4 hours
 
-Acceptance Criteria 1: 
-
-Acceptance Criteria 2: 
-
-Acceptance Criteria 3: 
-
 
 ***
 
