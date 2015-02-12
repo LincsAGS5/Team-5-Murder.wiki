@@ -15,7 +15,9 @@ Scrub Master duties: 2 hours
 
 **Josh Graves**
 
-Description of Objects: 
+Description of Objects: 4 hours
+Objects description in Inventory: 1 hour
+*Adding More* 
 
 
 ***
