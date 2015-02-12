@@ -43,13 +43,15 @@ Models for first sprint:
      Chairs x6 = 1 hour
      Unit = 2 hours
 
-Acceptance Criteria 1: Almost everything in the game will be intractable and have dialogue with them.
-
 Ready Story:
 
  To write short descriptions for every in-game object.
  Elapsed Time - 8hrs
- Acceptance Criteria - Every object should have at least one short description of at least one sentence in length
+ 
+Acceptance Criteria 1: Almost everything in the game will be interactive and have dialogue with them.
+
+Acceptance Criteria 2: Every object should have at least one short description of at least one sentence in length
+
 
 ***
 
