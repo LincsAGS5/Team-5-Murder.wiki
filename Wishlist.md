@@ -125,13 +125,17 @@ Vital!
 
 As Jennifer, I would want to have simple controls so I can maneuver easily around the game.
 
+Ready Stories: 
+First person Up, Down, Left, Right movement controls. 2 hours
+
 Estimated Time = 2 hour
 
-Acceptance Criteria 1: 
+Acceptance Criteria 1: Smooth camera movement
 
-Acceptance Criteria 2: 
+Acceptance Criteria 2: Good relative travelling speed.
 
-Acceptance Criteria 3: 
+Acceptance Criteria 3: Up, Down move forwards and backwards. Left, Right rotates camera from side to side.
+
 
 
 ***
