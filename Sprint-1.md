@@ -4,11 +4,9 @@ User Story: As Jennifer, I would want a interactive environment so the player ca
 
 Ready Stories:
 
-ToDo: Update Journal Description: 2 Hours
+ToDo: Update Journal Description: 4 Hours
 
 ToDo: Talking to people: 2 Hours
-
-ToDo: Accusing of Murder: Epic (2 hours) 
 
 ToDo: Scrub Master duties: 2 hours 
 
