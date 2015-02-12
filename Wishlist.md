@@ -51,16 +51,15 @@ Models for first sprint:
 
 Acceptance Criteria 1: Almost everything in the game will be intractable and have dialogue with them.
 
+Ready Story:
+
+ To write short descriptions for every in-game object.
+ Elapsed Time - 8hrs
+ Acceptance Criteria - Every object should have at least one short description of at least one sentence in length
+
 ***
 
-Task - To write short descriptions for every in-game object.
-Elapsed Time - 8hrs
-Acceptance Criteria - Every object should have at least one short description of at least one sentence in length
 
-***
-
-                            
- 
 **User Story 3**
  As Darren, I would want different types of puzzles to keep the game fresh and exciting.
 
