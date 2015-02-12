@@ -46,7 +46,7 @@ Models for first sprint:
      Glass cup = 1 hour  Cupboard = 1 hour
      Vase = 1 hour       Bed = 1 hour
      Plates = 1 hours
-     Chairs = 2 hours
+     Chairs x6 = 2 hours
      Unit = 1 hours
 
 Acceptance Criteria 1: Almost everything in the game will be intractable and have dialogue with them.
