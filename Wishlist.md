@@ -49,6 +49,12 @@ Models for first sprint:
      Chairs = 1 hour
      Unit = 1 hour
 
+Ready Stories:
+
+      Update Journal Description: 4 Hours
+      Talking to people: 2 Hours
+      Scrub Master duties: 2 hours
+
 Acceptance Criteria 1: 
 
 Acceptance Criteria 2: 
