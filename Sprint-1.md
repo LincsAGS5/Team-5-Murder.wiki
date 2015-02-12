@@ -39,6 +39,12 @@ ToDo: Objects description in Inventory: 1 hour
 
 **David Illidge**
 
+User Story: As Jennifer, I would want to have simple controls so I can maneuver easily around the game.
+
+Ready Stories: 
+
+
+
 
 ***
 ***
