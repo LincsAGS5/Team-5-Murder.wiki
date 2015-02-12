@@ -458,14 +458,14 @@ Acceptance Criteria 3:
 
 As Jennifer I want an easy to navigate level so that you don't keep getting lost so the player can focus more on the puzzles of the game.
 
-Estimated Time = 4 hours
+Ready Stories:
+Level created to dimensions and layout specified in design document. 4 hours
 
-Acceptance Criteria 1: 
+Each room loaded separately and moves rooms when door is clicked on. 2 hours.
 
-Acceptance Criteria 2: 
+Acceptance Criteria 1: Level design follows the floor plan and dimensions of the rooms.
 
-Acceptance Criteria 3: 
-
+Acceptance Criteria 2: Each room in a separate scene, a new scene is loaded when the specific door is clicked on.
 
 ***
 
