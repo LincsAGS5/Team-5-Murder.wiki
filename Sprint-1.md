@@ -49,18 +49,18 @@ ToDo: Objects description in Inventory: 1 hour
 
 
      
-   ToDo:  Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
-   ToDo: Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
-   ToDo:  Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
-   ToDo: Books = 1 hour      Kitchen = 1 hour
-   ToDo: Bullets = 1 hour    Lamp = 1 hour
-   ToDo: Knives = 1 hour
-   ToDo: Book Case = 1 hour
-   ToDo: Glass cup = 1 hour
-   ToDo: Vase = 1 hour
-   ToDo:  Plates = 1 hour
-   ToDo: Chairs = 1 hour
-   ToDo:  Unit = 1 hour
+     ToDo:  Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
+     ToDo: Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
+     ToDo:  Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
+     ToDo: Books = 1 hour      Kitchen = 1 hour
+     ToDo: Bullets = 1 hour    Lamp = 1 hour
+     ToDo: Knives = 1 hour
+     ToDo: Book Case = 1 hour
+     ToDo: Glass cup = 1 hour
+     ToDo: Vase = 1 hour
+     ToDo:  Plates = 1 hour
+     ToDo: Chairs = 1 hour
+     ToDo:  Unit = 1 hour
 
 
 ***
