@@ -41,7 +41,7 @@ Models for first sprint:
      Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
      Books = 1 hour      Kitchen = 1 hour
      Bullets = 1 hour    Lamp = 1 hour
-     Knives = 1 hour
+     Knives = 1 hour     Table = 1 hour
      Book Case = 1 hour
      Glass cup = 1 hour
      Vase = 1 hour
