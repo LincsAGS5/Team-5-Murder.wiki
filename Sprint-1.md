@@ -95,13 +95,13 @@ Ready Stories:
     Test Me: Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
     Test Me: Books = 1 hour      Kitchen = 1 hour
     Test Me: Bullets = 1 hour    Lamp = 1 hour
-    Test Me: Knives = 1 hour     Table = 1 hour
-    Test Me: Book Case = 1 hour  Draws x2 = 1 hour
-    Test Me: Glass cup = 1 hour  Cupboard = 1 hour
-    Test Me: Vase = 1 hour       Bed = 2 hour
+    Test Me: Knives = 1 hour     **Table = 1 hour**
+    Test Me: Book Case = 1 hour  **Draws x2 = 1 hour**
+    Test Me: Glass cup = 1 hour  **Cupboard = 1 hour**
+    Test Me: Vase = 1 hour       **Bed = 2 hour**
     Test Me: Plates = 1 hour
-    Test Me: Chairs x6 = 1 hour
-    Test Me: Unit = 2 hours
+    **Chairs x6 = 1 hour**
+    **Unit = 2 hours**
 
 
 ***
