@@ -3,8 +3,11 @@
 ToDo:
 
 Update Journal Description: 2 Hours
+
 Talking to people: 2 Hours
+
 Accusing of Murder: Epic (2 hours) 
+
 Scrub Master duties: 2 hours 
 
 ***
