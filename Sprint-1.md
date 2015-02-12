@@ -25,18 +25,19 @@ David Illidge
 
 
 Dayo Oye
-Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
- Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
- Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
- Books = 1 hour      Kitchen = 1 hour
- Bullets = 1 hour    Lamp = 1 hour
- Knives = 1 hour
- Book Case = 1 hour
- Glass cup = 1 hour
- Vase = 1 hour
- Plates = 1 hour
- Chairs = 1 hour
- Unit = 1 hour
+     
+     Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
+     Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
+     Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
+     Books = 1 hour      Kitchen = 1 hour
+     Bullets = 1 hour    Lamp = 1 hour
+     Knives = 1 hour
+     Book Case = 1 hour
+     Glass cup = 1 hour
+     Vase = 1 hour
+     Plates = 1 hour
+    Chairs = 1 hour
+    Unit = 1 hour
 
 
 ***
