@@ -4,11 +4,11 @@ User Story: As Jennifer, I would want a interactive environment so the player ca
 
 Ready Stories:
 
-ToDo: Update Journal Description: 4 Hours
+Test me : Update Journal Description: 4 Hours
 
-ToDo: Talking to people: 2 Hours
+Test me: Talking to people: 2 Hours
 
-ToDo: Scrub Master duties: 2 hours 
+Scrub Master duties: 2 hours 
 
 ***
 
