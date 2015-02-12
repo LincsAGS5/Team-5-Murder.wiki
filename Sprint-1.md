@@ -47,7 +47,9 @@ ToDo: Objects description in Inventory: 1 hour
 
 **Dayo Oye**
 
+User Story: As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
 
+Ready Stories:
      
      ToDo:  Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
      ToDo: Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
