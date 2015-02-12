@@ -1,4 +1,21 @@
-Alex Rimes 
+**Alex Rimes**
+
+ToDo:
+
+Update Journal Description: 2 Hours
+Talking to people: 2 Hours
+Accusing of Murder: Epic (2 hours) 
+Scrub Master duties: 2 hours 
+
+***
+
+***
+
+
+
+**Josh Graves**
+
+Description of Objects: 
 
 
 ***
@@ -7,16 +24,7 @@ Alex Rimes
 
 
 
-Josh Graves
-
-
-***
-
-***
-
-
-
-David Illidge
+**David Illidge**
 
 
 ***
@@ -24,7 +32,9 @@ David Illidge
 
 
 
-Dayo Oye
+**Dayo Oye**
+
+ToDo:
      
      Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
      Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
