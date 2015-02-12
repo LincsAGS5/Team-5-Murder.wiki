@@ -36,8 +36,8 @@ Dayo Oye
      Glass cup = 1 hour
      Vase = 1 hour
      Plates = 1 hour
-    Chairs = 1 hour
-    Unit = 1 hour
+     Chairs = 1 hour
+     Unit = 1 hour
 
 
 ***
