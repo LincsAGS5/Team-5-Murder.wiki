@@ -1,5 +1,9 @@
 **Alex Rimes**
 
+User Story: As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
+
+Ready Stories:
+
 ToDo:
 
 Update Journal Description: 2 Hours
@@ -17,6 +21,12 @@ Scrub Master duties: 2 hours
 
 
 **Josh Graves**
+
+User Story: As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
+
+Ready Stories:
+
+ToDo:
 
 Description of Objects: 4 hours
 
