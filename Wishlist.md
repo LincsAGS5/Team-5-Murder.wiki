@@ -5,6 +5,12 @@ As Martin, I would want to have multiple choice throughout the game so there can
 
 Estimated Time = 4 hours
 
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
+
 
 ***
 
@@ -42,6 +48,12 @@ Models for first sprint:
      Plates = 1 hour
      Chairs = 1 hour
      Unit = 1 hour
+
+Acceptance Criteria 1: 
+
+Acceptance Criteria 2: 
+
+Acceptance Criteria 3: 
 
 
 ***
