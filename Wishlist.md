@@ -354,7 +354,7 @@ Place holder items positioned in each room: 4 hours
 
 Place holder examine text when items are clicked on: 2 hours
 
-Adding certain items to inventory when clicked on: 4 hours (incomplete)
+Adding certain items to inventory when clicked on: 4 hours
 
 Acceptance Criteria 1: Items in each room are positioned correctly in accordance to design document.
 
