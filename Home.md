@@ -1,9 +1,9 @@
 Welcome to the Team-5-Murder wiki!
 
-Alex Rimes: alexrimes93.wordpress.com
+Alex Rimes: http://alexrimes93.wordpress.com
 
-Josh Graves: joshuagrave.wordpress.com
+Josh Graves: http://joshuagrave.wordpress.com
 
-David Illidge: davidillidge.wordpress.com
+David Illidge: http://davidillidge.wordpress.com
 
-Dayo Oye: dayooye351.wordpress.com
+Dayo Oye: http://dayooye351.wordpress.com
