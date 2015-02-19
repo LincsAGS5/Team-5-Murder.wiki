@@ -54,19 +54,6 @@ Acceptance Criteria 2: Every object should have at least one short description o
 
 
 ***
-
-User Story 5 As Martin, I would want a deep, immersing story that would make me want to return to the game again and again to see it through.
-
-Estimated Time = 4 hours
-
-Ready Story:
-
-Planning out the route of the player for the first part of the game = 4 hours
-
-Acceptance Criteria 1: Detailing the players route through the game.
-
-Acceptance Criteria 2: Detailing alternative routes that the player may take.
-
 ***
 
 
