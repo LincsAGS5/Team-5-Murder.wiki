@@ -26,6 +26,25 @@ Scrub Master duties: 2 hours
 
 ***
 
+Ready Story 1:
+
+Journal/Notes/Hints updates for the first Puzzle in detail = 2 hours
+
+Acceptance Criteria 1: Gives progression updates in the notes/journal when interacting with objects.
+
+Acceptance Criteria 2: If the player takes too long solving a puzzle, hints will appear.
+
+Ready Story 2:
+
+Journal/Notes/Hints updates for the first case in detail = 2 hours
+
+Acceptance Criteria 1: When interacting with objects due to the case, journal is updated.
+
+Acceptance Criteria 2: Hints will appear if the player takes too long.
+
+
+
+***
 ***
 
 
