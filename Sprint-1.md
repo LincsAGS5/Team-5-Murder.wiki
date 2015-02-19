@@ -42,7 +42,19 @@ Acceptance Criteria 1: When interacting with objects due to the case, journal is
 
 Acceptance Criteria 2: Hints will appear if the player takes too long.
 
+***
 
+User Story 5 As Martin, I would want a deep, immersing story that would make me want to return to the game again and again to see it through.
+
+Estimated Time = 4 hours
+
+Ready Story:
+
+Planning out the route of the player for the first part of the game = 4 hours
+
+Acceptance Criteria 1: Detailing the players route through the game.
+
+Acceptance Criteria 2: Detailing alternative routes that the player may take.
 
 ***
 ***
@@ -171,4 +183,3 @@ ToDo - The story is as yet unassigned
 <Who> - The name of the person the story is assigned to
 TestMe - The story has been completed and needs approval* from the group
 *Work that have been approved should have its story moved to the Completed page.
-
