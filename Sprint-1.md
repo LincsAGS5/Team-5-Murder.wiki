@@ -80,6 +80,26 @@ Acceptance Criteria 2: Each room in a separate scene, a new scene is loaded when
 
 
 ***
+As a Darren I want smooth character movement and interaction with objects so the game has good game flow.
+
+Estimated Time = EPIC!!!
+
+Ready Stories:
+
+Place holder items positioned in each room: 4 hours
+
+Place holder examine text when items are clicked on: 2 hours
+
+Adding certain items to inventory when clicked on: 4 hours
+
+Acceptance Criteria 1: Items in each room are positioned correctly in accordance to design document.
+
+Acceptance Criteria 2: Each item provides a placeholder examine text when clicked on.
+
+Acceptance Criteria 3: Story key items provide an option to add them to your inventory when selected.
+
+Acceptance Criteria 4: When selected to go into inventory the item is removed from screen and placed in inventory.
+
 ***
 
 
