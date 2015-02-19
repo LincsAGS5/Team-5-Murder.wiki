@@ -56,6 +56,26 @@ Acceptance Criteria 2: Every object should have at least one short description o
 ***
 
 
+Ready Story 1:
+
+Journal/Notes/Hints updates for the first Puzzle in detail = 2 hours
+
+Acceptance Criteria 1: Gives progression updates in the notes/journal when interacting with objects.
+
+Acceptance Criteria 2: If the player takes too long solving a puzzle, hints will appear.
+
+Ready Story 2: 
+
+Journal/Notes/Hints updates for the first case in detail = 2 hours
+
+Acceptance Criteria 1: When interacting with objects due to the case, journal is updated.
+
+Acceptance Criteria 2: Hints will appear if the player takes too long.
+
+
+***
+
+
 **User Story 3**
  As Darren, I would want different types of puzzles to keep the game fresh and exciting.
 
@@ -252,11 +272,13 @@ As Martin, I would want a deep, immersing story that would make me want to retur
 
 Estimated Time = 4 hours
 
-Acceptance Criteria 1: 
+Ready Story: 
 
-Acceptance Criteria 2: 
+Planning out the route of the player for the first part of the game = 4 hours 
 
-Acceptance Criteria 3: 
+Acceptance Criteria 1: Detailing the players route through the game. 
+
+Acceptance Criteria 2: Detailing alternative routes that the player may take.
 
 ***
 
