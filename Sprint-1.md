@@ -43,6 +43,23 @@ Elapsed Time - 8hrs
 Acceptance Criteria - Every object should have at least one short description of at least one sentence in length
 
 
+User Story 2: As Jennifer, I would want the game to contain relevant audio cues and sound effects, making the game more suspenseful and fun to play.
+
+Ready Stories:
+Test me: Sourcing and creating sound clips.
+Elapsed Time = 2 hours
+
+Acceptance Criteria - Having a variety of sound effects and short tunes that fit objects and scenes for the game.
+
+
+User Story 6: As Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
+
+Ready Stories:
+Test me: Sourcing and creating music.
+Elapsed Time = 4 hours
+
+Acceptance Criteria - Having quality music that fits the game theme.
+
 ***
 
 ***
