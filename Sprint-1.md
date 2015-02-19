@@ -130,13 +130,13 @@ User Story: As Jennifer, I would want a interactive environment so the player ca
 Ready Stories:
      
     Test Me: Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
-    Test Me: Notes = 1 hour      W.c, study, games room, central foyer. = 2 hours
+    **Test Me: Notes = 1 hour**      W.c, study, games room, central foyer. = 2 hours
     Test Me: Journals = 1 hour   Doors - dining room, drawing room, entrance, living room,  
-    Test Me: Books = 1 hour      Kitchen = 1 hour
-    Test Me: Bullets = 1 hour    Lamp = 1 hour
+    **Test Me: Books = 1 hour**      Kitchen = 1 hour
+    **Test Me: Bullets = 1 hour**    **Lamp = 1 hour**
     Test Me: Knives = 1 hour     **Table = 1 hour**
-    Test Me: Book Case = 1 hour  **Draws x2 = 1 hour**
-    Test Me: Glass cup = 1 hour  **Cupboard = 1 hour**
+    **Test Me: Book Case = 1 hour**  **Draws x2 = 1 hour**
+    **Test Me: Glass cup = 1 hour**  **Cupboard = 1 hour**
     Test Me: Vase = 1 hour       **Bed = 2 hour**
     Test Me: Plates = 1 hour
     **Chairs x6 = 1 hour**
