@@ -387,6 +387,7 @@ Acceptance Criteria 3: Story key items provide an option to add them to your inv
 
 Acceptance Criteria 4: When selected to go into inventory the item is removed from screen and placed in inventory.
 
+
 ***
 
 
@@ -523,6 +524,9 @@ Acceptance Criteria 1:
 Acceptance Criteria 2: 
 
 Acceptance Criteria 3: 
+
+
+
 
 
 ***
@@ -677,3 +681,19 @@ Acceptance Criteria 2 = ...
 etc...
 Status = Pending
 ***
+
+
+***
+***
+
+As Martin I want case 1 to be added to have a puzzle to be solved: 4 hours
+
+As Martin I want case 2 to be added to have a puzzle to be solved: 4 hours
+
+As Martin I want case 3 to be added to have a puzzle to be solved: 4 hours
+
+As Darren I want examine text to appear on screen so the player is informed as to what is happening: 1 hour.
+
+As Jennifer I want a bookcase puzzle to be implemented to reveal a secret room so mystery and puzzles are implemented: 4 hours
+
+As Jennifer I want a safe puzzle to be implemented to reveal the murder weapon: 4 hours
