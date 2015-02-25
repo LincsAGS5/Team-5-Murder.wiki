@@ -81,31 +81,6 @@ Acceptance Criteria 2: Hints will appear if the player takes too long.
 ***
 
 
-Ready story 3: 
-
-Writing out the biography for each suspect = 2 hours 
-
-Acceptance Criteria 1: At the start of the game, the bio's will be there.
-
-Acceptance Criteria 2: The bio's will explain the suspects: Name, Current outfit,
-                       Age, Hair colour, Shoe size, martial status, Height,
-                       and build.
-
-
-***
-
-
-Ready Story 4:
-
-Writing out the hints for every case and puzzle = 2 hours 
-
-Acceptance Criteria 1: Provides hints when player needs it. 
-
-Acceptance Criteria 2: Helps the player with Cases and Puzzles.
-
-
-***
-
 
 **User Story 3**
  As Darren, I would want different types of puzzles to keep the game fresh and exciting.
