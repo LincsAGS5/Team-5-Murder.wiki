@@ -86,16 +86,36 @@ Acceptance Criteria - Having a variety of sound effects and short tunes that fit
 
 ***
 
-User Story: As Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
+User Story: As Darren, I would want the game to have a good jazz-based theme tune that gets the player in the mood for a crime drama.
 
 Ready Stories:
 Test me: Sourcing and creating music.
-Estimates Time = 8 hours
-Elapsed Time = 12 hours
+Estimates Time = 4 hours
+Elapsed Time = 4 hours
 
 Acceptance Criteria - Having quality music that fits the game theme.
 
 ***
+
+User Story: As Darren, I would want the game to contain calm music for when the player is exploring and working on the case.
+
+Ready Stories:
+Test me: Sourcing and creating music.
+Estimates Time = 4 hours
+Elapsed Time = 4 hours
+
+Acceptance Criteria - Having quality music that fits the game theme.
+
+***
+
+User Story: As Darren, I would want the game to contain intense music for when the player is in danger or navigating a shocking scene.
+
+Ready Stories:
+Test me: Sourcing and creating music.
+Estimates Time = 4 hours
+Elapsed Time = 4 hours
+
+Acceptance Criteria - Having quality music that fits the game theme.
 
 ***
 
