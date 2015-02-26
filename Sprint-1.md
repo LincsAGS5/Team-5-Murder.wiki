@@ -42,6 +42,13 @@ Acceptance Criteria 1: When interacting with objects due to the case, journal is
 
 Acceptance Criteria 2: Hints will appear if the player takes too long.
 
+Ready Story 3:
+
+Writing out the biography for each suspect = 2 hours
+
+Acceptance Criteria 1: At the start of the game, the bio’s will be there.
+
+Acceptance Criteria 2: The bio’s will explain the suspects: Name, Current outfit, Age, Hair colour, Shoe size, martial status, Height, and build.
 ***
 
 User Story 5 As Martin, I would want a deep, immersing story that would make me want to return to the game again and again to see it through.
