@@ -16,7 +16,7 @@ Acceptance Criteria 3: Finding important objects to do with the case.
 ***
 
 
-Test me: Talking to people: 2 Hours
+Test me: Talking to people: EPIC
 
 Acceptance Criteria 1: The player will interact with the characters in game and then dialogue proceeds.
 
