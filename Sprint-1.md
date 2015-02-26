@@ -152,6 +152,70 @@ Acceptance Criteria 3: Story key items provide an option to add them to your inv
 
 Acceptance Criteria 4: When selected to go into inventory the item is removed from screen and placed in inventory.
 
+
+***
+As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
+
+Estimated Time: Epic
+
+Acceptance Criteria: Produce examine text on all objects when selected.
+
+Acceptance Criteria: Add key objects to inventory when examined.
+
+Acceptance Criteria: Be able to interact with puzzles correctly.
+
+Acceptance Criteria: Be able to interact with menu screens.
+
+***
+
+As Martin I want case 1 to be added to have a puzzle to be solved: 2 hours
+
+Includes:
+
+Examining body in central foyer
+Examining footprints in upper foyer
+Examining blood splatter in upper foyer
+Updating inventory with information regarding objects examined
+Acceptance Criteria: Produce examine text on all objects when selected.
+
+Acceptance Criteria: Add objects/notes to inventory when examined.
+
+Acceptance Criteria: Correctly positioned clues within the scene.
+
+***
+
+As Jennifer, I would want to be able to manage my inventory to keep it nicely organised and review clues already found. Estimated Time = 2 hours
+
+Includes:
+
+Adding each item into inventory when found.
+Providing examine text when item is viewed within the inventory.
+Acceptance Criteria: Inventory which contains all information on the items and clues found.
+
+Acceptance Criteria: Easy to find and navigate.
+
+Acceptance Criteria: Only shows items and clues once they have been found within the scene.
+***
+
+As Jennifer I want a bookcase puzzle to be implemented to reveal a secret room so mystery and puzzles are implemented: 4 hours (Incomplete)
+
+Includes:
+
+Bookcase movement.
+4 different books selectable around the room.
+Book being able to be placed in the slot on the bookshelf to trigger the door.
+Acceptance Criteria: Bookcase correctly moves when the puzzle is solved.
+
+Acceptance Criteria: Bookcase stays open after it has been solved once.
+
+Acceptance Criteria: Books can be used with the bookcase to solve the puzzle.
+***
+
+As Darren, I would want hints through-out the game to help me out when I get stuck at a particular stage. 4 hours
+
+Acceptance Criteria 1: A hints menu which allows you to select certain hints but not show them all at once.
+
+Acceptance Criteria 2: Every puzzle has clear hints to allow the user to continue through the game.
 ***
 
 
