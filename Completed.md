@@ -4,3 +4,10 @@ User Story: As Darren, I would want the game to have a good soundtrack that comp
 
 User Story: As Jennifer I want an easy to navigate level so that you don't keep getting lost so the player can focus more on the puzzles of the game.
 
+User Story: As Martin I want case 1 to be added to have a puzzle to be solved.
+
+User Story: As Jennifer, I would want to be able to manage my inventory to keep it nicely organised and review clues already found.
+
+User Story: As Jennifer I want a bookcase puzzle to be implemented to reveal a secret room so mystery and puzzles are implemented.
+
+User Story: As Darren, I would want hints through-out the game to help me out when I get stuck at a particular stage.
