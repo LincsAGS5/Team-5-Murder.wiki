@@ -11,3 +11,11 @@ User Story: As Jennifer, I would want to be able to manage my inventory to keep 
 User Story: As Jennifer I want a bookcase puzzle to be implemented to reveal a secret room so mystery and puzzles are implemented.
 
 User Story: As Darren, I would want hints through-out the game to help me out when I get stuck at a particular stage.
+
+User Story: As Jennifer I would want the cabinets to have a wood grain texture.
+
+User Story: As Jennifer I would want the couches to be in a brownish leather texture.
+
+User Story: As Jennifer I would want the wardrobe to have the same a wood grain texture as the cabinets do they match.
+
+
