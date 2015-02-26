@@ -9,8 +9,11 @@ All updates to the wiki relating to the current week's work should be complete b
 Sprint 1 
 
 Week 0 - 228 hours of work created
+
 Week 1 - 30 hours complete   - 198 hours remain
+
 Week 2 - 29 hours complete   - 169 hours remain
+
 Week 3 - 26 hours complete   - 143 hours remain
 
 
