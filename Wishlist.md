@@ -59,7 +59,7 @@ Acceptance Criteria 2: Every object should have at least one short description o
 
 Ready Story 1:
 
-Journal/Notes/Hints updates for the first Puzzle in detail = 2 hours
+Journal/Notes updates for the first Puzzle in detail = 2 hours
 
 Acceptance Criteria 1: Gives progression updates in the notes/journal when interacting with objects.
 
@@ -71,7 +71,7 @@ Acceptance Criteria 2: If the player takes too long solving a puzzle, hints will
 
 Ready Story 2: 
 
-Journal/Notes/Hints updates for the first case in detail = 2 hours
+Journal/Notes updates for the first case in detail = 2 hours
 
 Acceptance Criteria 1: When interacting with objects due to the case, journal is updated.
 
