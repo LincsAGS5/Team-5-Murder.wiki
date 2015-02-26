@@ -236,7 +236,7 @@ Status = Accepted.
 
 ***
 
-User Story 2: As Jennifer I would want the couches to be in a brownish leather texture.
+User Story: As Jennifer I would want the couches to be in a brownish leather texture.
 
 Estimated time = 2 hours.
 
