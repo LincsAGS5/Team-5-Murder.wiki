@@ -1,5 +1,6 @@
-User Stories from any sprint go below once approved by the group
+User Story: As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
 
-(i.e. it has been agreed that all acceptance criteria have been met).
+User Story: As Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
 
-Only the Scrum Master should edit this page.
+User Story: As Jennifer I want an easy to navigate level so that you don't keep getting lost so the player can focus more on the puzzles of the game.
+
