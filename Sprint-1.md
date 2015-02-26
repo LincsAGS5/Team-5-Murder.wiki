@@ -75,7 +75,7 @@ Acceptance Criteria - Every object should have at least one short description of
 
 ***
 
-User Story 2: As Jennifer, I would want the game to contain relevant audio cues and sound effects, making the game more suspenseful and fun to play.
+User Story: As Jennifer, I would want the game to contain relevant audio cues and sound effects, making the game more suspenseful and fun to play.
 
 Ready Stories:
 Test me: Sourcing and creating sound clips.
@@ -86,7 +86,7 @@ Acceptance Criteria - Having a variety of sound effects and short tunes that fit
 
 ***
 
-User Story 6: As Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
+User Story: As Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
 
 Ready Stories:
 Test me: Sourcing and creating music.
