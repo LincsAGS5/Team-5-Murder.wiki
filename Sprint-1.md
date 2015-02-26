@@ -89,7 +89,7 @@ User Story 6: As Darren, I would want the game to have a good soundtrack that co
 
 Ready Stories:
 Test me: Sourcing and creating music.
-Elapsed Time = 4 hours
+Elapsed Time = 8 hours
 
 Acceptance Criteria - Having quality music that fits the game theme.
 
