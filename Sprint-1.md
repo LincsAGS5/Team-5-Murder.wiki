@@ -79,7 +79,8 @@ User Story 2: As Jennifer, I would want the game to contain relevant audio cues 
 
 Ready Stories:
 Test me: Sourcing and creating sound clips.
-Elapsed Time = 2 hours
+Estimated Time = 4 hours
+Elapsed Time = 3 hours
 
 Acceptance Criteria - Having a variety of sound effects and short tunes that fit objects and scenes for the game.
 
@@ -89,7 +90,8 @@ User Story 6: As Darren, I would want the game to have a good soundtrack that co
 
 Ready Stories:
 Test me: Sourcing and creating music.
-Elapsed Time = 8 hours
+Estimates Time = 8 hours
+Elapsed Time = 12 hours
 
 Acceptance Criteria - Having quality music that fits the game theme.
 
