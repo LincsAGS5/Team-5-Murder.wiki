@@ -224,6 +224,48 @@ Acceptance Criteria 2: Every puzzle has clear hints to allow the user to continu
 
 User Story: As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
 
+User Story: As Jennifer I would want the book shelf to be in a brown wood texture
+
+Estimated time = 2 hours.
+
+Acceptance criteria 1 = The texture is in a brown wood texture.
+
+Acceptance criteria 2 = Texture size of 1024.
+
+Status = Accepted.
+
+***
+
+User Story 2: As Jennifer I would want the couches to be in a brownish leather texture.
+
+Estimated time = 2 hours.
+
+Acceptance criteria 1 = Texture size of 1024.
+
+Status = Accepted.
+
+***
+
+User Story: As Jennifer I would want the cabinets to have a wood grain texture.
+
+Estimated time = 2 hours.
+
+Acceptance criteria 1 = Texture size of 1024.
+
+Status = Accepted.
+
+***
+
+User Story: As Jennifer I would want the wardrobe to have the same a wood grain texture as the cabinets do they match.
+
+Estimated time = 2 hours.
+
+Acceptance criteria 1 = Texture size of 1024.
+
+Status = Accepted.
+
+***
+
 Ready Stories:
      
     Test Me: Keys = 1 hour       Ground floor)- kitchen, dinning room, drawing room, living room,    
