@@ -18,4 +18,9 @@ User Story: As Jennifer I would want the couches to be in a brownish leather tex
 
 User Story: As Jennifer I would want the wardrobe to have the same a wood grain texture as the cabinets do they match.
 
+User Story: As Darren, I would want the game to contain intense music for when the player is in danger or navigating a shocking scene.
+
+User Story: As Darren, I would want the game to contain calm music for when the player is exploring and working on the case.
+
+User Story: As Darren, I would want the game to have a good jazz-based theme tune that gets the player in the mood for a crime drama.
 
