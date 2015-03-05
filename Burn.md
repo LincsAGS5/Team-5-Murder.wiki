@@ -19,11 +19,12 @@ Week 3 - 26 hours complete   - 143 hours remain
 
 Sprint 2
 
+Week 4 - 30 hours complete - 113 hours remain
+
+Sprint 3
 ...the same thing...
 
 Week 0 - <-- initial estimate of work
 Week 1 - <-- work remaining at end of 1st week
 Week 2 - and so on...
-Sprint 3
-
 ...
