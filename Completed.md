@@ -27,3 +27,13 @@ As Darren, I would want the game to have a good jazz-based theme tune that gets 
 As Martin, I would want the visuals of the objects to look 3D in order to give the game environment depth.
 
 As Jennifer I want a safe puzzle to be implemented to reveal the murder weapon.
+
+As Darren I want examine text to appear on screen so the player is informed as to what is happening.
+
+As Martin I want easy interaction with game objects when examining them so that they aren't difficult to pick up.
+
+As Martin I want the controls to be simple to use so they can be quickly learnt and the player can get straight into the game.
+
+As Jennifer I want the game to be able to be used by both keyboard and wheelchair so multiple types of play can be used.
+
+As Jennifer I want an easy to use interface so that the game can be easily interacted with a wheelchair.
