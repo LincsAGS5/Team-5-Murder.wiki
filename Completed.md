@@ -16,11 +16,14 @@ As Jennifer I would want the cabinets to have a wood grain texture.
 
 As Jennifer I would want the couches to be in a brownish leather texture.
 
-As Jennifer I would want the wardrobe to have the same a wood grain texture as the cabinets do they match.
+As Jennifer I would want the wardrobe to have the same a wood grain texture as the cabinets do so they match.
 
-As Darren, I would want the game to contain intense music for when the player is in danger or navigating a shocking scene.
+As Darren, I would want the game to contain intense music for when the player is navigating a shocking scene.
 
 As Darren, I would want the game to contain calm music for when the player is exploring and working on the case.
 
 As Darren, I would want the game to have a good jazz-based theme tune that gets the player in the mood for a crime drama.
 
+As Martin, I would want the visuals of the objects to look 3D in order to give the game environment depth.
+
+As Jennifer I want a safe puzzle to be implemented to reveal the murder weapon.
