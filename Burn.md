@@ -21,6 +21,7 @@ Sprint 2
 
 Week 4 - 30 hours complete - 113 hours remain
 
+Week 5 - 30 hours complete - 83 hours remain
 Sprint 3
 ...the same thing...
 
