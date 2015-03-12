@@ -4,35 +4,7 @@ User Stories for the second sprint go below (copied from the Wish List).
 
 David Illidge
 
-As a Darren I want smooth character movement and interaction with objects so the game has good game flow.
 
-Ready Stories:
-
-Room layout created: 1 hour
-
-Place holder items positioned in each room:  2 hours
-
-Acceptance Criteria 1: Items in each room are positioned correctly within the room to all plenty of navigational space whilst maintaining a realistic layout.
-
-Acceptance Criteria 2: Each item provides a placeholder examine text when clicked on.
-
-Status = Accepted.
-
-***
-
-As Jennifer, I would want to be able to keep an up to date log of how my progress in the game is going so I can refer back to what I have found in case I get stuck or forget something. Estimated Time = 4 hours
-
-Ready Stories:
-
-Create new interface layout which has no menu: 1 hour
-
-Update the game log when objects are examined: 2 hours
-
-Acceptance Criteria 1: Game Log which correctly adds all information on the items and clues found.
-
-Acceptance Criteria 2: Easy to read log with no menus required when interacting with it.
-
-Status = Accepted.
 
 ***
 
@@ -82,7 +54,7 @@ Status = Accepted.
 
 Jarred Pepper
 
-Story: As Jennifer I want a realistic safe that I can access with a code so I can solve mystery’s and find exciting clues in the game.
+Story: As Jennifer I want a realistic safe that I can access with a code so I can solve the mystery and find exciting clues in the game.
 
 Estimated Time: 8 Hours
 Acceptance Criteria 1: Have a safe that can be accessed by an in game code.
@@ -90,36 +62,39 @@ Acceptance Criteria 2: Have a dial that can be rotated to log codes.
 Acceptance Criteria 3: Have a dial that rotates left and right.
 Acceptance Criteria 4: Have a close-up camera so the player can see the dial clearly
 Acceptance Criteria 5:Have a sliding door with a weapon within a weapon behind it.
-Status = Accepted.
+Status = Pending.
 
 ***
 
 **Matthew Moore**
 
-As Jennifer I want the game to be able to be played with a controller so that my friends can play the game on the same level as me
+User Story As Jennifer, I would want the game to contain relevant audio cues and sound effects, making the game more suspenseful and fun to play.
 
-Estimated Time: 2 Hours
+Estimated Time = 4 hours
 
-Acceptance Criteria 1: Camera is moved around using a Xbox 360 controller 
+Acceptance Criteria 1: Sound effects are played when required. Eg footsteps when moving, safe dial click when turning the dial
+Acceptance Criteria 2: Each sound effect is realistic
 
-Status: Accepted
-
-***
-
-As Jennifer I want a usable safe dial so that I can interact with the game with my wheelchair
-
-Estimated Time: 2 Hours
-
-Acceptance Criteria 1: Safe dial can be controlled using the Kinect controller
-
-Status: Accepted
+Status = Pending
 
 ***
 
-As Jennifer I want a responsive control system so that I can play the game using my wheelchair
+User Story As Darren, I would want the game to have a good soundtrack that compliments both the story and game play, making the game more fun overall.
 
-Estimated Time: 4 Hours
+Estimated Time = 8 hours
 
-Acceptance Criteria 1: Camera is moved around using the Kinect controls
+Acceptance Criteria 1: Relevant backing soundtrack for the game to be played during game play.
 
-Status: Accepted 
+Status = Pending
+
+***
+
+As Jennifer I want to be able to interact with objects using the Kinect so I can examine objects and find clues.
+
+Estimated Time = 
+
+Acceptance Criteria 1: A cursor can be moved by moving your hand in front of the Kinect.  
+
+Acceptance Criteria 2: When the cursor hovers over the same object for a period of time the object is examined (clicked)
+
+Status = Pending
