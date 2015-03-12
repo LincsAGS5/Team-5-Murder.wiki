@@ -37,3 +37,11 @@ As Martin I want the controls to be simple to use so they can be quickly learnt 
 As Jennifer I want the game to be able to be used by both keyboard and wheelchair so multiple types of play can be used.
 
 As Jennifer I want an easy to use interface so that the game can be easily interacted with a wheelchair.
+
+As Jennifer, I would want to be able to keep an up to date log of how my progress in the game is going so I can refer back to what I have found in case I get stuck or forget something.
+
+As Jennifer I want the game to be able to be played with a controller so that my friends can play the game on the same level as me
+
+As Jennifer I want a usable safe dial so that I can interact with the game with my wheelchair
+
+As Jennifer I want a responsive control system so that I can play the game using my wheelchair
