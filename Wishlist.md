@@ -263,3 +263,13 @@ Acceptance Criteria 1: A cinematic video is played when the player solves the mu
 Acceptance Criteria 2: The video is a replay of the murder taking place.  
 Acceptance Criteria 3: The replay isn't very graphic so the player doesn't get disturbed by it.  
 Acceptance Criteria 4: The player is able to move around whilst the cut scene is taking place.
+
+***
+
+**User Story**
+As Darren I would like a splash screen at the start of the game so that the player has some context of what the game is before being thrown straight into it.
+
+Estimated = 2 hours
+
+Acceptance Criteria 1: A suitable splash screen is created matching the art style of the game.
+Acceptance Criteria 2: The splash screen is played when the game is loaded lasting 5 seconds before the main game scene is loaded.
