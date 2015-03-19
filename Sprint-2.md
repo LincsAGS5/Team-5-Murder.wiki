@@ -349,6 +349,15 @@ Acceptance Criteria 5:Have a sliding door with a weapon within a weapon behind i
 Status = Pending.
 
 ***
+Story: As Jennifer I want a hidden intractable safe in the level that gives a close up camera of the dial mechanisms once discovered.
+
+Estimated Time: 8 hours.
+Acceptance Criteria 1: The safe can be accessed by pressing an object in the scene.
+Acceptance Criteria 2: All safe mechanisms can be accessed in the game scene.
+Acceptance Criteria 3: The close up camera and its mechanics can be discarded if the player wants to stop cracking the safe.
+Status: Accepted.
+
+***
 
 **Matthew Moore**
 
