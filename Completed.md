@@ -1,3 +1,9 @@
+As Jennifer I want a usable control system so that I can interact with the game using my hands.
+
+As Jennifer I want a usable safe dial so that I can interact with the game with my wheelchair.
+
+As Jennifer I want a responsive control system so that I can play the game using my wheelchair.
+
 As Jennifer I would want the coffee table, bed, dinner table and chair to have a realistic texture to them so the overall visual aesthetic feels more real and compelling.
 
 As Jennifer I would want to see a coffee table in the house so i know where they put their already prepared coffee when they weren't drinking it.
