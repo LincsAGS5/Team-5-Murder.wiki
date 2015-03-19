@@ -1,3 +1,21 @@
+As Jennifer I would want the coffee table, bed, dinner table and chair to have a realistic texture to them so the overall visual aesthetic feels more real and compelling.
+
+As Jennifer I would want to see a coffee table in the house so i know where they put their already prepared coffee when they weren't drinking it.
+
+As Jennifer I would want to see models of stools in the house so i know what the occupants sat on when they weren't sitting on the sofas.
+
+As Jennifer I would want to a fireplace in the house so i know how they kept each other warm when winter came around.
+
+As Jennifer I would want to see models of light sources in the game so I know how what they used to see around the house.
+
+As Jennifer I would want to see models of light sources in the game so I know how they saw around the house.
+
+As Jennifer I would want to see a kitchen area in the game so I know where they cooked meals.
+
+As Jennifer I would want to see a fridge and freezer so i know where they kept frozen food.
+
+As Jennifer I would want to see models of curtains in the house so i know how they stopped sunlight from coming in.
+
 As Jennifer, I would want a interactive environment so the player can pick up different objects to solve puzzles.
 
 As Darren, I would want the game to have a good soundtrack that compliments both the story and gameplay, making the game more fun overall.
