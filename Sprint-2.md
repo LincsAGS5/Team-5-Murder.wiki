@@ -166,6 +166,83 @@ Status = accepted.
 
 ***
 
+User Story 10: As Jennifer I would want to see a kitchen area in the game so I know where they cooked meals.
+
+Estimated time = 4 hours.
+
+Task 1 – Kitchen Hobs
+
+Acceptance criteria 1 = Polygon limit of 1000.
+
+Acceptance criteria 2 = The model looks like a kitchen hob.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Task 2 – Oven
+
+Acceptance criteria 1 = Polygon limit of 300.
+
+Acceptance criteria 2 = The model looks like an oven.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Task 3 – Draws
+
+Acceptance criteria 1 = Polygon limit of 2000.
+
+Acceptance criteria 2 = The models look like kitchen draws.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Task 4 – Kitchen sink
+
+Acceptance criteria 1 = Polygon limit of 400.
+
+Acceptance criteria 2 = The model looks like a kitchen sink.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Status = Accepted.
+
+***
+
+User Story 11: As Jennifer I would want to see a fridge and freezer so i know where they kept frozen food.
+
+Estimated time = 1 hour.
+
+Acceptance criteria 1 = Polygon limit of 400.
+
+Acceptance criteria 2 = The model looks like an oven.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Status = Accepted.
+
+***
+
+User Story 12: As Jennifer I would want to see models of light sources in the game so I know how what they used to see around the house.
+
+Estimated time = 1 hour.
+
+Task 1 – Living room light source
+
+Acceptance criteria 1 = Polygon limit of 500.
+
+Acceptance criteria 2 = The model looks like a light sources hob.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Task 2 – Kitchen light source 
+
+Acceptance criteria 1 = Polygon limit of 500.
+
+Acceptance criteria 2 = The model looks like a light sources hob.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Status = Accepted
+
+***
 
 Jarred Pepper
 
