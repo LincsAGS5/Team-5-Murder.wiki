@@ -8,8 +8,6 @@ All updates to the wiki relating to the current week's work should be complete b
 
 ** Sprint 1 **
 
-96 hours of work in total
-
 Week 0 - 96 hours of work in total
 
 Week 1 - 32 hours complete   - 64 hours remaining
