@@ -244,6 +244,30 @@ Status = Accepted
 
 ***
 
+User Story 13: As Jennifer I would want to see models of light sources in the game so I know how they saw around the house.
+
+Estimated time = 1 hour.
+
+Task 1 – Entrance door
+
+Acceptance criteria 1 = Polygon limit of 200.
+
+Acceptance criteria 2 = The model looks like a door.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Task 2 – Bedroom door
+
+Acceptance criteria 1 = Polygon limit of 100.
+
+Acceptance criteria 2 = The model looks like a door.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Status = Accepted
+
+***
+
 Jarred Pepper
 
 Story: As Jennifer I want a realistic safe that I can access with a code so I can solve the mystery and find exciting clues in the game.
