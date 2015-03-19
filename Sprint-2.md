@@ -295,6 +295,26 @@ Status = Pending
 
 ***
 
+As Jennifer I want a usable control system so that I can interact with the game using my hands
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: Player can interact with objects in scene by raising hand
+
+Status: Accepted
+
+***
+
+As Jennifer I want a usable safe dial so that I can interact with the game with my wheelchair
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Safe dial can be controlled using the Kinect controller
+
+Status: Accepted
+
+***
+
 User Story As Darren, I would want the game to have a good soundtrack that compliments both the story and game play, making the game more fun overall.
 
 Estimated Time = 8 hours
@@ -302,6 +322,16 @@ Estimated Time = 8 hours
 Acceptance Criteria 1: Relevant backing soundtrack for the game to be played during game play.
 
 Status = Pending
+
+***
+
+As Jennifer I want a responsive control system so that I can play the game using my wheelchair
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Camera is moved around using the Kinect controls
+
+Status: Accepted 
 
 ***
 
