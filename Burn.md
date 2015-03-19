@@ -9,6 +9,7 @@ All updates to the wiki relating to the current week's work should be complete b
 **Sprint 1 **
 
 96 hours of work in total
+
 Week 1 - 32 hours complete   - 64 hours remaining
 
 Week 2 - 32 hours complete   - 32 hours remaining
@@ -19,6 +20,7 @@ Week 3 - 32 hours complete   - 0 hours remaining
 Sprint 2
 
 96 hours of work in total
+
 Week 1 - 32 hours complete   - 64 hours remaining
 
 Week 2 - 32 hours complete   - 32 hours remaining
