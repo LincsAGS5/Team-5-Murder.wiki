@@ -52,6 +52,54 @@ Status = Accepted.
 
 ***
 
+User story 5: As Jennifer I would want the coffee table, bed, dinner table and chair to have a realistic texture to them so the overall visual aesthetic feels more real and compelling. 
+
+Estimated time – 8 hours
+
+Task 1 – Dinner Table Textured.
+
+Acceptance criteria 1 = The model should have a wood texture.
+
+Acceptance criteria 2 = 1024 texture size
+
+Time allocated – 1 hour.
+
+Task 2 – Coffee Table Textured
+
+Acceptance criteria 1 = Bottom half of  model should have a wood texture.
+
+Acceptance criteria 2 = Top of the model should have a different wood texture to the bottom half.
+
+Acceptance criteria 2 = 1024 Texture size
+
+Time allocated – 1 hour.
+
+Task 3 – Chair
+
+Acceptance criteria 1 = Bottom half of  model should have a wood texture.
+
+Acceptance criteria 2 = The seat should have a different wood texture to the rest of the model.
+
+Acceptance criteria 2 = 1024 Texture size
+
+Time allocated – 2 hours
+
+Task 4 – Bed
+
+Acceptance criteria 1 = Bed-cover should have the same texture as the pillows.
+
+Acceptance criteria 2 = Bed stand should have a wood texture.
+
+Acceptance criteria 3 = The size of each texture should be 1024.
+
+Acceptance criteria 4 = The bed-sheet and bed should have there own unique texture.
+
+Time – 2 hours.
+
+Status = accepted.
+
+***
+
 Jarred Pepper
 
 Story: As Jennifer I want a realistic safe that I can access with a code so I can solve the mystery and find exciting clues in the game.
