@@ -1,10 +1,78 @@
 User Stories for the second sprint go below (copied from the Wish List).
 
 
-
 David Illidge
 
+As Jennifer, I want to be able to keep an up to date log of how my progress in the game is going so I can refer back to what I have found in case I get stuck or forget something.
 
+Task 1:
+
+Create a texture for the game log.
+
+Estimated Time: 2 hours
+
+Acceptance Criteria 1: The texture matches the rest of the game art style.
+
+Status = Accepted
+
+Task 2:
+
+Update the examine text of all items.
+
+Estimated Time: 1 hour
+
+Acceptance Criteria 1: The current placeholder examine text is replaced with new relevant text.
+
+Acceptance Criteria 2: When each item is examined the correct examine text appears in the game log.
+
+Status = Accepted
+
+Task 3:
+
+Import the game log texture into unity and replace it in the scene.
+
+Estimated Time: 2 hours
+
+Acceptance Criteria 1: The current texture is replaced and the new texture is implemented.
+
+Acceptance Criteria 2: A suitable font is imported into Unity and used in the game log overlay.
+
+Status = Accepted
+
+***
+
+User Story As Darren, I would want to see high quality graphics so that the game is not painful to navigate and look at, it is pleasing to the eye instead.
+Estimated Time: Epic
+
+Task 1: Import all models and textures into the scene.
+
+Estimated Time: 2 hours
+
+Task took 4 hours due to issues when importing. Each model had to be imported, scaled, positioned and have colliders added.
+
+Acceptance Criteria 1: All models  and textures currently created are added into the scene.
+
+Acceptance Criteria 2: Each model is correctly positioned and scaled within the scene.
+
+Status = Accepted
+
+Task 2: Find suitable floor texturing.
+
+Estimated time: 2 hours
+
+Acceptance Criteria 1: Floor is textured with a suitable style.
+
+Status = Accepted
+
+***
+
+User Story As Darren I would like a splash screen at the start of the game so that the player has some context of what the game is before being thrown straight into it.
+
+Estimated = 2 hours
+
+Acceptance Criteria 1: A suitable splash screen is created matching the art style of the game. Acceptance Criteria 2: The splash screen is played when the game is loaded lasting 5 seconds before the main game scene is loaded.
+
+Status = Pending
 
 ***
 
