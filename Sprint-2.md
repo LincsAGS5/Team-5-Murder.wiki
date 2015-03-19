@@ -100,6 +100,73 @@ Status = accepted.
 
 ***
 
+User Story 6: As Jennifer I would want to see a coffee table in the house so i know where they put their alread prepared coffee when they weren't drinking it.
+
+Estimated time = 1 hour.
+
+Acceptance criteria 1 = Polygon limit of 300.
+
+Acceptance criteria 2 = The model looks like a coffee table.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Status = accepted.
+
+***
+
+User Story 7: As Jennifer I would want to see models of stools in the house so i know what the occupants sat on when they weren't sitting on the sofas.
+
+Estimated time = 1 hour.
+
+Acceptance criteria 1 = Polygon limit of 200.
+
+Acceptance criteria 2 = The model looks like a stool.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Status = accepted.
+
+***
+
+User Story 8: As Jennifer I would want to a fireplace in the house so i know how they kept each other warm when winter came around.
+
+Estimated time = 2 hour.
+
+Task 1 – Log
+
+Acceptance criteria 1 = Polygon limit of 1200.
+
+Acceptance criteria 2 = The model looks like a log.
+
+Acceptance criteria 3 = The model can be in a mixture of triangles and quads.
+
+Task 2 – Fireplace. 
+
+Acceptance criteria 1 = Polygon limit of 100.
+
+Acceptance criteria 2 = The model looks like a fireplace.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Status = accepted.
+
+***
+
+User Story 9: As Jennifer I would want to see models of curtains in the house so i know how they stopped sunlight from coming in.
+
+Estimated time = 4 hour.
+
+Acceptance criteria 1 = Polygon limit of 2500.
+
+Acceptance criteria 2 = The models look like curtains.
+
+Acceptance criteria 3 = The majority of the models should be in quads.
+
+Status = accepted.
+
+***
+
+
 Jarred Pepper
 
 Story: As Jennifer I want a realistic safe that I can access with a code so I can solve the mystery and find exciting clues in the game.
