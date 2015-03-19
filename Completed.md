@@ -1,3 +1,5 @@
+Story: As Jennifer I want a hidden intractable safe in the level that gives a close up camera of the dial mechanisms once discovered.
+
 As Jennifer I want a usable control system so that I can interact with the game using my hands.
 
 As Jennifer I want a usable safe dial so that I can interact with the game with my wheelchair.
