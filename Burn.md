@@ -10,18 +10,21 @@ All updates to the wiki relating to the current week's work should be complete b
 
 Week 0 - 228 hours of work created
 
-Week 1 - 30 hours complete   - 198 hours remain
+Week 1 - 30 hours complete   - 60 hours remaining
 
-Week 2 - 29 hours complete   - 169 hours remain
+Week 2 - 30 hours complete   - 30 hours remaining
 
-Week 3 - 26 hours complete   - 143 hours remain
+Week 3 - 30 hours complete   - 0 hours remaining
 
 
 Sprint 2
 
-Week 4 - 30 hours complete - 113 hours remain
+Week 4 - 30 hours complete - 60 hours remaining
 
-Week 5 - 30 hours complete - 83 hours remain
+Week 5 - 30 hours complete - 30 hours remaining
+
+Week 6 - 30 hours complete - 0 hours remaining
+
 Sprint 3
 ...the same thing...
 
