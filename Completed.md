@@ -45,3 +45,29 @@ As Jennifer I want the game to be able to be played with a controller so that my
 As Jennifer I want a usable safe dial so that I can interact with the game with my wheelchair
 
 As Jennifer I want a responsive control system so that I can play the game using my wheelchair
+
+User Story As Darren, I would want to see high quality graphics so that the game is not painful to navigate and look at, it is pleasing to the eye instead.
+Estimated Time: Epic (Incomplete...Change to complete when finished.)
+
+     Task: Create bookcase model
+     Task: Create safe model
+     Task: Create door model
+     Task: Create fridge model
+     Task: Create sink model
+     Task: Create cooker model
+     Task: Create counter model
+     Task: Create kitchen cupboard model
+     Task: Create dining chair model
+     Task: Create dining table model
+     Task: Create wardrobe model
+     Task: Create bedside table model
+     Task: Create cupboard model
+     Task: Create bed model
+     Task: Create painting model
+     Task: Create stool model
+     Task: Create fireplace model
+     Task: Create coffee table model
+     Task: Create couch model
+     Task: Create book model
+     Task: Create log model
+
