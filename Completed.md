@@ -1,3 +1,33 @@
+As Jennifer I want a usable safe so that I can finish the storyline of the game
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Safe camera shows when the painting is selected
+
+Acceptance Criteria 2: Painting moves out of the way from the safe when selected
+
+Status: Accepted
+
+As Jennifer I want a interactable control system so that I can play the game while in my wheelchair
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Camera moves around the scene by rotating left or right and moving forwards and backwards
+
+Acceptance Criteria 2: Player can interact with objects by raising a hand
+
+Status: Accepted
+
+As Jennifer I wanted a usable UI so that I can see my interactions within the game world
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: UI shows onscreen upon game start
+
+Acceptance Criteria 2: Text shows onscreen upon item click
+
+Status: Accepted
+
 Task 1: Make each face of each wall able to take a different texture rather than shared walls with shared textures.  
 
 Estimated Time = 1 hour.  
