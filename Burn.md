@@ -34,7 +34,7 @@ Week 3 - 32 hours complete   - 0 hours remaining
 
 Week 0 - 96 hours of work in total
 
-Week 1 - 24 Hours Complete    - 72 Hours Remaining
+Week 1 - 28 Hours Complete    - 68 Hours Remaining
 
 Week 2 -                     - 
 
