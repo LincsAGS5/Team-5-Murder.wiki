@@ -51,6 +51,6 @@ Task 3: Bed Model, UV Mapping & Material Assignment.
 Estimated Time = 1 hour.  
 Acceptance Criteria 1: The bed should look modern in agreement with the rest of the house.  
 Acceptance Criteria 2: The bed should be made from leather to match the leather sofa.  
-Status = Accepted  
+Status: Pending
 ---
 
