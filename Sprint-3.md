@@ -8,7 +8,7 @@ ToDo - The story is as yet unassigned
 <Who> - The name of the person the story is assigned to
 TestMe - The story has been completed and needs approval* from the group
 *Work that have been approved should have its story moved to the Completed page.
-
+---
 User Story: "As Jennifer, I want each room to have a different appearance so that I the house is more realistic and immersive."  
 
 Task 1: Make each face of each wall able to take a different texture rather than shared walls with shared textures.  
