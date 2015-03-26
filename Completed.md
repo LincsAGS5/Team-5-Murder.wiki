@@ -1,3 +1,35 @@
+Task 1: Make each face of each wall able to take a different texture rather than shared walls with shared textures.  
+
+Estimated Time = 1 hour.  
+Acceptance Criteria 1: All six faces of the cubes making up the walls can have different textures.  
+Acceptance Criteria 2: All parts of the wall have a uniform texture scale.  
+Status: Accepted  
+
+User Story: "As Darren, I want to be able to easily tell which objects I can interact with so that I don't have to try to interact with every object to find out if they are interactive."  
+
+Estimated Time = 1 hour.  
+Acceptance Criteria 1: Interactive objects should glow when the player goes near them.  
+Status = Accepted  
+
+User Story: "As Jennifer I want the game to have models that fit the theme of the house so the level is more congruent and realistic.  
+
+Task 1: Toilet Model, UV Mapping & Material Assignment  
+
+Estimated Time = 1 hour.  
+Acceptance Criteria 1: The toilet should look like a modern toilet.  
+Acceptance Criteria 2: The toilet should have water in its bowl.  
+Acceptance Criteria 3: The materials should complement a white bathroom environment.  
+Status = Accepted  
+
+Task 2: Bathtub Model, UV Mapping & Material Assignment.  
+
+Acceptance Criteria 1: The bathtub should fit lengthways into the bathroom at its correct size.  
+Acceptance Criteria 2: The materials should agree with a white bathroom environment.  
+Status = Accepted  
+
+
+
+
 Story: As Jennifer I want a hidden intractable safe in the level that gives a close up camera of the dial mechanisms once discovered.
 
 As Jennifer I want a usable control system so that I can interact with the game using my hands.
