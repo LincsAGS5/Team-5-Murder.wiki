@@ -1,3 +1,13 @@
+User Story: “As Jennifer, I want each room to have a different appearance so that I the house is more realistic and immersive.”
+
+Task 2: Create and apply textures for the walls and floors of each room of the house.
+
+Estimated Time = 4 hours.
+
+Acceptance Criteria 1: Textures created for every object in the scene
+
+Status: Accepted
+
 User Story: As Jennifer I want to have 3D sounds that get louder the closer the player gets to certain in game objects.
 
 Estimated Time: 2 Hours.
