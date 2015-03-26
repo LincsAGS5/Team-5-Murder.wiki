@@ -1,3 +1,39 @@
+User Story: As Jennifer I want to have 3D sounds that get louder the closer the player gets to certain in game objects.
+
+Estimated Time: 2 Hours.
+
+Acceptance Criteria 1: Sound effects get louder/quieter depending on the players position.
+
+Status: Accepted
+
+User Story: As Caryl I want a end scene for when the game is completed that reflects the theme of the game.
+
+Estimated Time: 2 Hours.
+
+Acceptance Criteria 1: A end scene that fits in with the murder mystery theme.
+
+Acceptance Criteria 2: An option to play the game again.
+
+Status: Accepted
+
+User Story: As Jennifer I want particle effects emitting from in game objects to make the game more aesthetically pleasing.
+
+Estimated Time: 2 Hours.
+
+Acceptance Criteria 1:  Particle effects emitting from the in game fireplace.
+
+Acceptance Criteria 2: Particle effects emitting from the in game sink.
+
+Status: Accepted
+
+User Story:  As Caryl I want well polished game that has all in game text grammatically correct.
+
+Estimated Time: 2 Hours.
+
+Acceptance Criteria 1:  All in game text is grammatically correctly.
+
+Status: Accepted
+
 As Jennifer I want a usable safe so that I can finish the storyline of the game
 
 Estimated Time: 2 Hours
