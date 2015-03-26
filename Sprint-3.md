@@ -28,7 +28,7 @@ User Story: "As Darren, I want to be able to easily tell which objects I can int
 
 Estimated Time = 1 hour.  
 Acceptance Criteria 1: Interactive objects should glow when the player goes near them.  
-Status: Accepted  
+Status = Accepted  
 ---
 User Story: "As Jennifer I want the game to have models that fit the theme of the house so the level is more congruent and realistic.  
 
@@ -38,19 +38,19 @@ Estimated Time = 1 hour.
 Acceptance Criteria 1: The toilet should look like a modern toilet.  
 Acceptance Criteria 2: The toilet should have water in its bowl.  
 Acceptance Criteria 3: The materials should complement a white bathroom environment.  
-Status: Accepted  
+Status = Accepted  
   
 Task 2: Bathtub Model, UV Mapping & Material Assignment.  
 
 Acceptance Criteria 1: The bathtub should fit lengthways into the bathroom at its correct size.  
 Acceptance Criteria 2: The materials should agree with a white bathroom environment.  
-Status: Accepted  
+Status = Accepted  
   
 Task 3: Bed Model, UV Mapping & Material Assignment.  
 
 Estimated Time = 1 hour.  
 Acceptance Criteria 1: The bed should look modern in agreement with the rest of the house.  
 Acceptance Criteria 2: The bed should be made from leather to match the leather sofa.  
-Status: Accepted  
+Status = Accepted  
 ---
 
