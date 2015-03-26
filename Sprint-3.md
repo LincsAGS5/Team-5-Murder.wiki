@@ -21,7 +21,7 @@ Status: Accepted
 Task 2: Create and apply textures for the walls and floors of each room of the house.  
 
 Estimated Time = 4 hours.  
-Acceptance Criteria 1:  
+Acceptance Criteria 1:/  
 Status: Pending  
 ---
 User Story: "As Darren, I want to be able to easily tell which objects I can interact with so that I don't have to try to interact with every object to find out if they are interactive."  
